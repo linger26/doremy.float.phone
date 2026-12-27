@@ -17,7 +17,7 @@ android {
     compileSdk 36
 
     defaultConfig {
-        applicationId "app.floatphone.shell"
+        applicationId "com.linger26.doremy"
         minSdk 26
         targetSdk 34
         // versionCode 必须严格递增，否则 Android 拒绝覆盖安装（表现为「应用未安装」）。
